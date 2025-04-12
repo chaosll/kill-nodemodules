@@ -2,7 +2,7 @@
   "name": "kill-folders",
   "displayName": "kill-folders",
   "description": "use nodejs fs to delete folders, like node_modules",
-  "publisher": "chaosll",
+  "publisher": "chaosqk",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.99.0"
@@ -10,7 +10,11 @@
   "categories": [
     "Other"
   ],
-  "icon": "src/source/delete.jpg",
+  "icon": "source/delete.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chaosll/kill-nodemodules"
+  },
   "activationEvents": [],
   "main": "./dist/extension.js",
   "contributes": {
